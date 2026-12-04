@@ -6,13 +6,13 @@
     "#9B51E0",
     "#F2994A",
     "#65717E",
-    "#FFCD11",
+    "#E0B84A",
     "#27AE60",
     "#D64545"
   ],
   "background": "#18222D",
   "foreground": "#E6EBF0",
-  "tableAccent": "#FFCD11",
+  "tableAccent": "#E0B84A",
   "good": "#27AE60",
   "neutral": "#F2994A",
   "bad": "#D64545",
@@ -414,6 +414,16 @@
             },
             "textSize": 9
           }
+        ],
+        "border": [
+          {
+            "radius": 4
+          }
+        ],
+        "dropdown": [
+          {
+            "borderRadius": 4
+          }
         ]
       }
     },
@@ -455,6 +465,100 @@
         "border": [
           {
             "show": false
+          }
+        ]
+      }
+    },
+    "actionButton": {
+      "*": {
+        "border": [
+          {
+            "radius": 4
+          }
+        ],
+        "shape": [
+          {
+            "rectangleRoundedCurve": 4
+          }
+        ]
+      }
+    },
+    "pageNavigator": {
+      "*": {
+        "border": [
+          {
+            "radius": 4
+          }
+        ],
+        "shape": [
+          {
+            "rectangleRoundedCurve": 4
+          }
+        ]
+      }
+    },
+    "bookmarkNavigator": {
+      "*": {
+        "border": [
+          {
+            "radius": 4
+          }
+        ],
+        "shape": [
+          {
+            "rectangleRoundedCurve": 4
+          }
+        ]
+      }
+    },
+    "advancedSlicerVisual": {
+      "*": {
+        "border": [
+          {
+            "radius": 4
+          }
+        ],
+        "layout": [
+          {
+            "rectangleRoundedCurve": 4
+          }
+        ],
+        "shapeCustomRectangle": [
+          {
+            "rectangleRoundedCurve": 4
+          }
+        ]
+      }
+    },
+    "listSlicer": {
+      "*": {
+        "border": [
+          {
+            "radius": 4
+          }
+        ],
+        "dropdownButton": [
+          {
+            "cornerRadius": 4
+          }
+        ],
+        "dropdownMenu": [
+          {
+            "cornerRadius": 4
+          }
+        ],
+        "pills": [
+          {
+            "cornerRadius": 4
+          }
+        ]
+      }
+    },
+    "textSlicer": {
+      "*": {
+        "border": [
+          {
+            "radius": 4
           }
         ]
       }

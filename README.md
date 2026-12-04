@@ -21,9 +21,14 @@ Shared colours, type and layout rules for every Helios Cognition dashboard.
    - main chart at x 16, y 264, 724 × 440;
    - table at x 756, y 264, 508 × 440.
 
+## Power BI theme details
+
+- Buttons, page/bookmark navigators and every slicer type use a 4px corner radius.
+- Dark theme: highlighted bars and the table accent use soft gold `#E0B84A`.
+
 ## The five rules
 
-1. **Yellow `#FFCD11` is a spotlight.** Use it for one thing per view: the bar, line or KPI that matters.
+1. **The highlight colour is a spotlight.** Use it for one thing per view: the bar, line or KPI that matters. In dark Power BI dashboards it's soft gold `#E0B84A`; elsewhere it's CAT yellow `#FFCD11`.
 2. **Blue, teal and purple are categories. Green, orange and red mean good, warning and bad.** Never swap them.
 3. **Chart titles state what the chart shows:** "Downtime spiked at Ruwais on Tuesday", not "Downtime chart".
 4. **Always show the comparison period and data freshness:** "vs last week", "Data to 20 Nov, 06:00 GST".
@@ -33,7 +38,8 @@ Shared colours, type and layout rules for every Helios Cognition dashboard.
 
 | Name | Hex | Meaning |
 | --- | --- | --- |
-| CAT_YELLOW | `#FFCD11` | Highlight / brand |
+| CAT_YELLOW | `#FFCD11` | Brand; highlight in light theme |
+| HIGHLIGHT_DARK | `#E0B84A` | Highlight in dark Power BI theme (soft gold) |
 | CAT_BLUE | `#2F80ED` | Series 1, info |
 | CAT_TEAL | `#20B2AA` | Series 2 |
 | CAT_PURPLE | `#9B51E0` | Series 3 |
