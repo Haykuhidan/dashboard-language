@@ -1,4 +1,5 @@
-/* Helios Dashboard Language — component styles. Every value is a token from tokens.json. */
+/* Helios Dashboard Language — component styles. Every value is a token: load helios-tokens.css first.
+   Highlight = soft gold #E0B84A in dark, CAT yellow #FFCD11 in light. Buttons, selects, chips and segmented controls use 4px corners. */
 body { margin: 0; font-family: var(--font-sans); background: var(--bg); color: var(--text); font-size: 14px; line-height: 20px; }
 .hd-num { font-variant-numeric: tabular-nums; }
 .hd-pad { padding: var(--space-4); }
@@ -13,7 +14,7 @@ body { margin: 0; font-family: var(--font-sans); background: var(--bg); color: v
 .hd-header__sep { width: 1px; height: 20px; background: var(--border); }
 .hd-header__page { font-size: 14px; color: var(--on-chrome-muted); white-space: nowrap; }
 .hd-header__end { margin-left: auto; display: flex; align-items: center; gap: var(--space-3); font-size: 12px; color: var(--on-chrome-muted); }
-.hd-header__accent { width: 4px; height: 20px; border-radius: 2px; background: var(--cat-yellow); }
+.hd-header__accent { width: 4px; height: 20px; border-radius: 2px; background: var(--highlight); }
 
 /* Panel: the base surface for everything */
 .hd-panel { background: var(--panel); border: 1px solid var(--border); border-radius: var(--radius-md); padding: var(--space-4); min-width: 0; }
@@ -28,7 +29,7 @@ body { margin: 0; font-family: var(--font-sans); background: var(--bg); color: v
 .hd-kpi__value { font-size: 32px; line-height: 36px; font-weight: 600; color: var(--text); font-variant-numeric: tabular-nums; }
 .hd-kpi__unit { font-size: 15px; font-weight: 500; color: var(--text-muted); margin-left: 4px; }
 .hd-kpi__meta { display: flex; align-items: center; gap: var(--space-2); font-size: 12px; line-height: 16px; color: var(--text-muted); }
-.hd-kpi--focus { border-color: var(--cat-yellow); }
+.hd-kpi--focus { border-color: var(--highlight); }
 .hd-delta { font-weight: 600; font-variant-numeric: tabular-nums; }
 .hd-delta--good { color: var(--status-good); }
 .hd-delta--bad { color: var(--status-bad); }
@@ -77,11 +78,11 @@ body { margin: 0; font-family: var(--font-sans); background: var(--bg); color: v
 /* Filters */
 .hd-filters { display: flex; align-items: center; gap: var(--space-3); flex-wrap: wrap; }
 .hd-filter-label { font-size: 12px; font-weight: 500; color: var(--text-muted); }
-.hd-seg { display: inline-flex; padding: 2px; gap: 2px; background: var(--bg); border: 1px solid var(--border); border-radius: var(--radius-md); }
-.hd-seg button { font: inherit; font-size: 12px; line-height: 16px; height: 28px; padding: 0 var(--space-3); border: 0; border-radius: 6px; background: transparent; color: var(--text-muted); cursor: pointer; }
-.hd-seg button[aria-pressed="true"] { background: var(--panel-raised); color: var(--text); font-weight: 600; box-shadow: inset 0 -2px 0 var(--cat-yellow); }
+.hd-seg { display: inline-flex; padding: 2px; gap: 2px; background: var(--bg); border: 1px solid var(--border); border-radius: var(--radius-sm); }
+.hd-seg button { font: inherit; font-size: 12px; line-height: 16px; height: 28px; padding: 0 var(--space-3); border: 0; border-radius: 2px; background: transparent; color: var(--text-muted); cursor: pointer; }
+.hd-seg button[aria-pressed="true"] { background: var(--panel-raised); color: var(--text); font-weight: 600; box-shadow: inset 0 -2px 0 var(--highlight); }
 .hd-select { font: inherit; font-size: 12px; height: 32px; padding: 0 var(--space-3); border: 1px solid var(--text-muted); border-radius: var(--radius-sm); background: var(--panel); color: var(--text); display: inline-flex; align-items: center; gap: var(--space-2); cursor: pointer; }
-.hd-chip { font: inherit; font-size: 12px; height: 28px; padding: 0 var(--space-2) 0 var(--space-3); border-radius: var(--radius-sm); border: 1px solid var(--cat-yellow); background: var(--highlight-soft); color: var(--text); display: inline-flex; align-items: center; gap: var(--space-2); }
+.hd-chip { font: inherit; font-size: 12px; height: 28px; padding: 0 var(--space-2) 0 var(--space-3); border-radius: var(--radius-sm); border: 1px solid var(--highlight); background: var(--highlight-soft); color: var(--text); display: inline-flex; align-items: center; gap: var(--space-2); }
 .hd-updated { margin-left: auto; font-size: 11px; color: var(--text-muted); }
 
 /* Layout */

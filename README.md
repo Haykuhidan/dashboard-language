@@ -8,7 +8,7 @@ Shared colours, type and layout rules for every Helios Cognition dashboard.
 | --- | --- |
 | `powerbi/` | Power BI themes. **Helios-Dark.json** is the default; **Helios-Light.json** is for reports and print. |
 | `python/helios_style.py` | Colour constants for Plotly, Dash, Streamlit and matplotlib. |
-| `web/` | `tokens.json` (every colour, size and spacing value) and `helios-components.css` (header, KPI tiles, tables, badges). |
+| `web/` | `helios-tokens.css` (CSS variables: link it first), `helios-components.css` (header, KPI tiles, tables, badges) and `tokens.json` (the source values). |
 | `docs/` | The rules: colour meaning, writing chart titles, and how each component works. |
 
 ## Power BI in 3 steps
