@@ -21,8 +21,8 @@
   --text-muted: #9AA7B4;
   --link: #6AA6F7;
   --on-brand: #111820;
-  --highlight: #E0B84A;
-  --highlight-soft: #E0B84A24;
+  --highlight: var(--cat-orange);
+  --highlight-soft: #F2994A29;
   --series-1: var(--cat-blue);
   --series-2: var(--cat-teal);
   --series-3: var(--cat-purple);

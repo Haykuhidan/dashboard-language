@@ -1,5 +1,5 @@
 /* Helios Dashboard Language — component styles. Every value is a token: load helios-tokens.css first.
-   Highlight = soft gold #E0B84A in dark, CAT yellow #FFCD11 in light. Buttons, selects, chips and segmented controls use 4px corners. */
+   Highlight = CAT orange #F2994A in dark, CAT yellow #FFCD11 in light. Buttons, selects, chips and segmented controls use 4px corners. */
 body { margin: 0; font-family: var(--font-sans); background: var(--bg); color: var(--text); font-size: 14px; line-height: 20px; }
 .hd-num { font-variant-numeric: tabular-nums; }
 .hd-pad { padding: var(--space-4); }
