@@ -23,7 +23,7 @@ Shared colours, type and layout rules for every Helios Cognition dashboard.
 
 ## Power BI theme details
 
-- Buttons, page/bookmark navigators and every slicer type use a 4px corner radius.
+- Every visual, button, navigator and slicer uses a 4px corner radius.
 - Dark theme: highlighted bars and the table accent use CAT orange `#F2994A`.
 
 ## The five rules

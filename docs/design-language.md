@@ -46,7 +46,7 @@ One family: the system UI sans (Segoe UI on the team's Windows machines), so the
 
 ## Space and shape
 
-A 4px base. `space-4` (16px) is the number to remember: panel padding *and* the gap between panels. `radius-md` 8px for panels and the header, `radius-sm` 4px for badges, inputs and bar ends. The only shadow, `shadow-float`, is for tooltips and dropdowns.
+A 4px base. `space-4` (16px) is the number to remember: panel padding *and* the gap between panels. Every corner is 4px: `radius-md` for panels, tiles and the header, `radius-sm` for badges, inputs and bar ends (the only exception is 2px on buttons nested inside the segmented control). The only shadow, `shadow-float`, is for tooltips and dropdowns.
 
 ## Iconography
 
