@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=1280">
+<title>Dashboard landing page</title>
+<link rel="stylesheet" href="../web/helios-tokens.css">
+<link rel="stylesheet" href="../web/helios-components.css">
+<style>
+body{margin:0}
+a{color:var(--link);text-decoration:none}a:hover{color:var(--text)}
+.tile:hover{border-color:var(--cat-yellow)}
+.open{color:var(--text);border:1px solid var(--text-muted)}
+.tile:hover .open{background:var(--cat-yellow);border-color:var(--cat-yellow);color:var(--on-brand)}
+.sub{background:var(--panel-raised);border:1px solid var(--border)}
+.sub:hover{border-color:var(--text-muted)}
+</style>
+</head>
+<body>
+<div style="width: 1280px; height: 720px; box-sizing: border-box; padding: 16px 24px; display: flex; flex-direction: column; gap: 16px; background: var(--bg); color: var(--text); font-family: var(--font-sans); overflow: hidden">
+<header class="hd-header">
+<span class="hd-header__logo">logo</span>
+<span class="hd-header__product">Helios Cognition</span>
+</header>
+<div style="display: flex; align-items: flex-end; justify-content: space-between; gap: 24px">
+<div>
+<h1 class="hd-page-title">Choose a dashboard</h1>
+<p class="hd-page-sub">Open the full report, or go straight to a page inside it</p>
+</div>
+<div style="display: flex; align-items: center; gap: 12px">
+<span style="font-size: 15px; line-height: 20px; font-weight: 600">3 of 4 refreshed on time today</span>
+<span class="hd-num" style="font-size: 12px; color: var(--text-muted)">25 Dec 2026, 08:00 GST</span>
+</div>
+</div>
+<main style="flex: 1 1 0; min-height: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); grid-auto-rows: minmax(0, 1fr); gap: 16px">
+
+<section class="hd-panel tile" style="display: flex; flex-direction: column; justify-content: space-between">
+<div style="display: flex; flex-direction: column; gap: 16px">
+<div style="display: flex; align-items: flex-start; justify-content: space-between; gap: 16px">
+<div>
+<h2 style="margin: 0; font-size: 24px; line-height: 28px; font-weight: 600">Sales and marketing</h2>
+<p style="margin: 4px 0 0; font-size: 14px; line-height: 20px; color: var(--text-muted)">Are we winning the right customers?</p>
+</div>
+<a class="open" href="#sales" aria-label="Open Sales and marketing" style="flex: none; display: inline-flex; align-items: center; height: 38px; padding: 0 16px; border-radius: 4px; font-size: 14px; font-weight: 600">Open</a>
+</div>
+<nav aria-label="Sales and marketing pages" style="display: flex; gap: 8px">
+<a class="sub" href="#sales" style="display: inline-flex; align-items: center; height: 34px; padding: 0 12px; border-radius: 4px; font-size: 14px">Pipeline</a>
+<a class="sub" href="#sales" style="display: inline-flex; align-items: center; height: 34px; padding: 0 12px; border-radius: 4px; font-size: 14px">Campaigns</a>
+<a class="sub" href="#sales" style="display: inline-flex; align-items: center; height: 34px; padding: 0 12px; border-radius: 4px; font-size: 14px">Regions</a>
+</nav>
+</div>
+<div style="display: flex; align-items: flex-end; justify-content: space-between; gap: 16px; border-top: 1px solid var(--gridline); padding-top: 12px">
+<div style="display: flex; flex-direction: column; gap: 6px">
+<span style="font-size: 12px; line-height: 16px; color: var(--text-muted)">Refreshes, last 14 days</span>
+<div role="img" aria-label="Sales and marketing: 14 of 14 refreshes on time" style="display: flex; align-items: flex-end; gap: 4px; height: 20px">
+<span style="width: 12px; border-radius: 2px; height: 20px; background: var(--status-good)"></span>
+<span style="width: 12px; border-radius: 2px; height: 20px; background: var(--status-good)"></span>
+<span style="width: 12px; border-radius: 2px; height: 20px; background: var(--status-good)"></span>
+<span style="width: 12px; border-radius: 2px; height: 20px; background: var(--status-good)"></span>
+<span style="width: 12px; border-radius: 2px; height: 20px; background: var(--status-good)"></span>
+<span style="width: 12px; border-radius: 2px; height: 20px; background: var(--status-good)"></span>
+<span style="width: 12px; border-radius: 2px; height: 20px; background: var(--status-good)"></span>
+<span style="width: 12px; border-radius: 2px; height: 20px; background: var(--status-good)"></span>
+<span style="width: 12px; border-radius: 2px; height: 20px; background: var(--status-good)"></span>
+<span style="width: 12px; border-radius: 2px; height: 20px; background: var(--status-good)"></span>
+<span style="width: 12px; border-radius: 2px; height: 20px; background: var(--status-good)"></span>
+<span style="width: 12px; border-radius: 2px; height: 20px; background: var(--status-good)"></span>
+<span style="width: 12px; border-radius: 2px; height: 20px; background: var(--status-good)"></span>
+<span style="width: 12px; border-radius: 2px; height: 20px; background: var(--status-good)"></span>
+</div>
+</div>
+<div style="display: flex; align-items: center; gap: 12px">
+<span class="hd-num" style="font-size: 12px; color: var(--text-muted)">Today, 06:00</span>
+<span class="hd-badge hd-badge--good">On time</span>
+</div>
+</div>
+</section>
+
+<section class="hd-panel tile" style="display: flex; flex-direction: column; justify-content: space-between">
+<div style="display: flex; flex-direction: column; gap: 16px">
+<div style="display: flex; align-items: flex-start; justify-content: space-between; gap: 16px">
+<div>
+<h2 style="margin: 0; font-size: 24px; line-height: 28px; font-weight: 600">Finance</h2>
+<p style="margin: 4px 0 0; font-size: 14px; line-height: 20px; color: var(--text-muted)">Are we on budget, and where is the cash?</p>
+</div>
+<a class="open" href="#finance" aria-label="Open Finance" style="flex: none; display: inline-flex; align-items: center; height: 38px; padding: 0 16px; border-radius: 4px; font-size: 14px; font-weight: 600">Open</a>
+</div>
+<nav aria-label="Finance pages" style="display: flex; gap: 8px">
+<a class="sub" href="#finance" style="display: inline-flex; align-items: center; height: 34px; padding: 0 12px; border-radius: 4px; font-size: 14px">Profit and loss</a>
+<a class="sub" href="#finance" style="display: inline-flex; align-items: center; height: 34px; padding: 0 12px; border-radius: 4px; font-size: 14px">Cash flow</a>
+<a class="sub" href="#finance" style="display: inline-flex; align-items: center; height: 34px; padding: 0 12px; border-radius: 4px; font-size: 14px">Budget vs actual</a>
+</nav>
+</div>
+<div style="display: flex; align-items: flex-end; justify-content: space-between; gap: 16px; border-top: 1px solid var(--gridline); padding-top: 12px">
+<div style="display: flex; flex-direction: column; gap: 6px">
+<span style="font-size: 12px; line-height: 16px; color: var(--text-muted)">Refreshes, last 14 days</span>
+<div role="img" aria-label="Finance: 13 of 14 refreshes on time, one failed" style="display: flex; align-items: flex-end; gap: 4px; height: 20px">
+<span style="width: 12px; border-radius: 2px; height: 20px; background: var(--status-good)"></span>
+<span style="width: 12px; border-radius: 2px; height: 20px; background: var(--status-good)"></span>
+<span style="width: 12px; border-radius: 2px; height: 20px; background: var(--status-good)"></span>
+<span style="width: 12px; border-radius: 2px; height: 20px; background: var(--status-good)"></span>
+<span style="width: 12px; border-radius: 2px; height: 20px; background: var(--status-good)"></span>
+<span style="width: 12px; border-radius: 2px; height: 5px; background: var(--status-bad)"></span>
+<span style="width: 12px; border-radius: 2px; height: 20px; background: var(--status-good)"></span>
+<span style="width: 12px; border-radius: 2px; height: 20px; background: var(--status-good)"></span>
+<span style="width: 12px; border-radius: 2px; height: 20px; background: var(--status-good)"></span>
+<span style="width: 12px; border-radius: 2px; height: 20px; background: var(--status-good)"></span>
+<span style="width: 12px; border-radius: 2px; height: 20px; background: var(--status-good)"></span>
+<span style="width: 12px; border-radius: 2px; height: 20px; background: var(--status-good)"></span>
+<span style="width: 12px; border-radius: 2px; height: 20px; background: var(--status-good)"></span>
+<span style="width: 12px; border-radius: 2px; height: 20px; background: var(--status-good)"></span>
+</div>
+</div>
+<div style="display: flex; align-items: center; gap: 12px">
+<span class="hd-num" style="font-size: 12px; color: var(--text-muted)">Today, 05:30</span>
+<span class="hd-badge hd-badge--good">On time</span>
+</div>
+</div>
+</section>
+
+<section class="hd-panel tile" style="display: flex; flex-direction: column; justify-content: space-between">
+<div style="display: flex; flex-direction: column; gap: 16px">
+<div style="display: flex; align-items: flex-start; justify-content: space-between; gap: 16px">
+<div>
+<h2 style="margin: 0; font-size: 24px; line-height: 28px; font-weight: 600">Operations and supply chain</h2>
+<p style="margin: 4px 0 0; font-size: 14px; line-height: 20px; color: var(--text-muted)">Is everything in stock and arriving on time?</p>
+</div>
+<a class="open" href="#operations" aria-label="Open Operations and supply chain" style="flex: none; display: inline-flex; align-items: center; height: 38px; padding: 0 16px; border-radius: 4px; font-size: 14px; font-weight: 600">Open</a>
+</div>
+<nav aria-label="Operations and supply chain pages" style="display: flex; gap: 8px">
+<a class="sub" href="#operations" style="display: inline-flex; align-items: center; height: 34px; padding: 0 12px; border-radius: 4px; font-size: 14px">Inventory</a>
+<a class="sub" href="#operations" style="display: inline-flex; align-items: center; height: 34px; padding: 0 12px; border-radius: 4px; font-size: 14px">Deliveries</a>
+<a class="sub" href="#operations" style="display: inline-flex; align-items: center; height: 34px; padding: 0 12px; border-radius: 4px; font-size: 14px">Suppliers</a>
+</nav>
+</div>
+<div style="display: flex; align-items: flex-end; justify-content: space-between; gap: 16px; border-top: 1px solid var(--gridline); padding-top: 12px">
+<div style="display: flex; flex-direction: column; gap: 6px">
+<span style="font-size: 12px; line-height: 16px; color: var(--text-muted)">Refreshes, last 14 days</span>
+<div role="img" aria-label="Operations and supply chain: 11 of 14 refreshes on time, three late including today" style="display: flex; align-items: flex-end; gap: 4px; height: 20px">
+<span style="width: 12px; border-radius: 2px; height: 20px; background: var(--status-good)"></span>
+<span style="width: 12px; border-radius: 2px; height: 20px; background: var(--status-good)"></span>
+<span style="width: 12px; border-radius: 2px; height: 20px; background: var(--status-good)"></span>
+<span style="width: 12px; border-radius: 2px; height: 12px; background: var(--status-warn)"></span>
+<span style="width: 12px; border-radius: 2px; height: 20px; background: var(--status-good)"></span>
+<span style="width: 12px; border-radius: 2px; height: 20px; background: var(--status-good)"></span>
+<span style="width: 12px; border-radius: 2px; height: 20px; background: var(--status-good)"></span>
+<span style="width: 12px; border-radius: 2px; height: 20px; background: var(--status-good)"></span>
+<span style="width: 12px; border-radius: 2px; height: 20px; background: var(--status-good)"></span>
+<span style="width: 12px; border-radius: 2px; height: 12px; background: var(--status-warn)"></span>
+<span style="width: 12px; border-radius: 2px; height: 20px; background: var(--status-good)"></span>
+<span style="width: 12px; border-radius: 2px; height: 20px; background: var(--status-good)"></span>
+<span style="width: 12px; border-radius: 2px; height: 20px; background: var(--status-good)"></span>
+<span style="width: 12px; border-radius: 2px; height: 12px; background: var(--status-warn)"></span>
+</div>
+</div>
+<div style="display: flex; align-items: center; gap: 12px">
+<span class="hd-num" style="font-size: 12px; color: var(--text-muted)">Yesterday, 06:15</span>
+<span class="hd-badge hd-badge--warn">Late</span>
+</div>
+</div>
+</section>
+
+<section class="hd-panel tile" style="display: flex; flex-direction: column; justify-content: space-between">
+<div style="display: flex; flex-direction: column; gap: 16px">
+<div style="display: flex; align-items: flex-start; justify-content: space-between; gap: 16px">
+<div>
+<h2 style="margin: 0; font-size: 24px; line-height: 28px; font-weight: 600">HR and people</h2>
+<p style="margin: 4px 0 0; font-size: 14px; line-height: 20px; color: var(--text-muted)">Do we have the people we need, and are they staying?</p>
+</div>
+<a class="open" href="#people" aria-label="Open HR and people" style="flex: none; display: inline-flex; align-items: center; height: 38px; padding: 0 16px; border-radius: 4px; font-size: 14px; font-weight: 600">Open</a>
+</div>
+<nav aria-label="HR and people pages" style="display: flex; gap: 8px">
+<a class="sub" href="#people" style="display: inline-flex; align-items: center; height: 34px; padding: 0 12px; border-radius: 4px; font-size: 14px">Headcount</a>
+<a class="sub" href="#people" style="display: inline-flex; align-items: center; height: 34px; padding: 0 12px; border-radius: 4px; font-size: 14px">Hiring</a>
+<a class="sub" href="#people" style="display: inline-flex; align-items: center; height: 34px; padding: 0 12px; border-radius: 4px; font-size: 14px">Turnover</a>
+</nav>
+</div>
+<div style="display: flex; align-items: flex-end; justify-content: space-between; gap: 16px; border-top: 1px solid var(--gridline); padding-top: 12px">
+<div style="display: flex; flex-direction: column; gap: 6px">
+<span style="font-size: 12px; line-height: 16px; color: var(--text-muted)">Refreshes, last 14 days</span>
+<div role="img" aria-label="HR and people: 13 of 14 refreshes on time, one late" style="display: flex; align-items: flex-end; gap: 4px; height: 20px">
+<span style="width: 12px; border-radius: 2px; height: 20px; background: var(--status-good)"></span>
+<span style="width: 12px; border-radius: 2px; height: 20px; background: var(--status-good)"></span>
+<span style="width: 12px; border-radius: 2px; height: 20px; background: var(--status-good)"></span>
+<span style="width: 12px; border-radius: 2px; height: 20px; background: var(--status-good)"></span>
+<span style="width: 12px; border-radius: 2px; height: 20px; background: var(--status-good)"></span>
+<span style="width: 12px; border-radius: 2px; height: 20px; background: var(--status-good)"></span>
+<span style="width: 12px; border-radius: 2px; height: 20px; background: var(--status-good)"></span>
+<span style="width: 12px; border-radius: 2px; height: 20px; background: var(--status-good)"></span>
+<span style="width: 12px; border-radius: 2px; height: 12px; background: var(--status-warn)"></span>
+<span style="width: 12px; border-radius: 2px; height: 20px; background: var(--status-good)"></span>
+<span style="width: 12px; border-radius: 2px; height: 20px; background: var(--status-good)"></span>
+<span style="width: 12px; border-radius: 2px; height: 20px; background: var(--status-good)"></span>
+<span style="width: 12px; border-radius: 2px; height: 20px; background: var(--status-good)"></span>
+<span style="width: 12px; border-radius: 2px; height: 20px; background: var(--status-good)"></span>
+</div>
+</div>
+<div style="display: flex; align-items: center; gap: 12px">
+<span class="hd-num" style="font-size: 12px; color: var(--text-muted)">Today, 04:00</span>
+<span class="hd-badge hd-badge--good">On time</span>
+</div>
+</div>
+</section>
+</main>
+<footer style="display: flex; align-items: center; justify-content: space-between; gap: 24px; font-size: 11px; line-height: 14px; color: var(--text-muted)">
+<div class="hd-legend" style="align-items: flex-end">
+<span><i style="background: var(--status-good); height: 12px"></i>On time</span>
+<span><i style="background: var(--status-warn); height: 8px"></i>Late</span>
+<span><i style="background: var(--status-bad); height: 4px"></i>Failed</span>
+</div>
+<span>Sample data. Source: Power BI refresh history</span>
+</footer>
+</div>
+</body>
+</html>
